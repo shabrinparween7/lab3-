@@ -1,0 +1,23 @@
+
+# My First Repository
+
+## Description
+CSE103 lab repository - LAB 3.
+
+## Objective
+To learn how Git tracks changes using the staging area and commits.
+
+## Topics Covered
+- Git Status
+- Git Add
+- Git Commit
+- Git Log
+- Git Diff
+- Git Show
+
+## Version History
+- Version 1: Initial Hello Git message.
+- Version 2: Updated output message.
+
+## Subject
+CSE103 - GitHub Collaboration & API Interaction
